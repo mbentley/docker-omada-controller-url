@@ -285,8 +285,11 @@ case "${1}" in
   beta-6.4.0.41)
     OMADA_URL="https://static.tp-link.com/upload/beta/2026/202612/20261201/Omada_Network_Application_v6.4.0.41_linux_x64_20261125105201.tar.gz"
     ;;
-  beta|beta-6.4.0.51)
+  beta-6.4.0.51)
     OMADA_URL="https://static.tp-link.com/upload/beta/2026/202612/20261211/Omada_Network_Application_v6.4.0.51_linux_x64_20261209101834.tar.gz"
+    ;;
+  beta|beta-6.4.0.53)
+    OMADA_URL="https://static.tp-link.com/upload/beta/2026/202612/20261215/Omada_Network_Application_v6.4.0.53_linux_x64_20261212093455.tar.gz"
     ;;
   *)
     exit 1
